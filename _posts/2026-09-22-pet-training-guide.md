@@ -120,4 +120,6 @@ featured: false
 
 다음 편의는 [요정작](/blackdesert/2026/09/22/fairy-training-guide/)의 자동 물약입니다.
 
+> **무한 펫 사료 보물 (2026년 12월 9일):** 신규 보물 **아타니스의 빛나는 그릇**을 사용하면 반려동물의 배부른 상태가 무한(∞) 유지됩니다. 요리 부산물 `풍미의 결정` 1,000개 + 연금 부산물 `축복의 흔적` 1,000개 + `풍요를 담은 사료 단지`(간이 요리)를 모아 지혜의 고목 **오비 벨렌**에게 가문 1회 의뢰를 완료한 뒤 조합합니다. ([보물 목록](/blackdesert/2026/09/02/black-desert-treasure-list/) · [12/9 업데이트](https://www.kr.playblackdesert.com/ko-KR/News/Detail?groupContentNo=16641&countryType=ko-KR))
+
 ※ 재료·의뢰명은 패치에 따라 바뀔 수 있습니다. 훈련 직전 공식 가이드를 확인하세요.
